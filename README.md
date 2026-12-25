@@ -1,4 +1,4 @@
-<p align="center">
+
  <a href="https://www.star-history.com/ravixalgorithm">
   <picture>
    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?user=ravixalgorithm&year=2026&theme=dark" />
@@ -6,7 +6,9 @@
    <img alt="Top Committer" src="https://api.star-history.com/badge?user=ravixalgorithm&year=2026" />
   </picture>
  </a>
-</p>
+
+
+
 ### Ravi Pratap Singh
 #### [Founder @ Open Dev Society](https://github.com/Open-Dev-Society) | [Founder @ Onto](https://buildonto.dev)
 
