@@ -22,7 +22,7 @@
 | **[KineUI](https://kine-ui.vercel.app/)** | `Beta` | Spatial gesture interactions @ <16ms latency. |
 
 #### ✦ Impact
-- **Total Stars:** 12,700+ across Open Dev Society repositories.
+- **Total Stars:** 22,700+ across Open Dev Society repositories.
 - **Total Users:** 15,500+ monthly active users on open-source production tools.
 - **Recognition:** GitHub Trending Repo (Globally), featured on HelloGitHub.
 - **Validation:** YC Startup School attendee, Selected for Immersion by Google for Startup powered by Antler.
