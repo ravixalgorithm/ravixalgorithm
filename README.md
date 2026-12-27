@@ -18,12 +18,12 @@
 | Project | Status | Impact |
 | :--- | :--- | :--- |
 | **[Onto](https://buildonto.dev)** | `v1.0-alpha` | Eliminating the "React Tax" for AI Agents. |
-| **[OpenStock](https://github.com/Open-Dev-Society/OpenStock)** | `Production` | 12,700+ Stars | 15,500+ Active Users. |
+| **[OpenStock](https://github.com/Open-Dev-Society/OpenStock)** | `Production` | 12,700+ Stars |
 | **[KineUI](https://kine-ui.vercel.app/)** | `Beta` | Spatial gesture interactions @ <16ms latency. |
 
 #### ✦ Impact
-- **Total Stars:** 19,300+ across Open Dev Society repositories.
-- **Total Users:** 14,500+ monthly active users on open-source production tools.
+- **Total Stars:** 12,700+ across Open Dev Society repositories.
+- **Total Users:** 15,500+ monthly active users on open-source production tools.
 - **Recognition:** GitHub Trending Repo (Globally), featured on HelloGitHub.
 - **Validation:** YC Startup School attendee, Selected for Immersion by Google for Startup powered by Antler.
 
