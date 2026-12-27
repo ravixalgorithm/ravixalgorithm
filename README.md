@@ -18,7 +18,7 @@
 | Project | Status | Impact |
 | :--- | :--- | :--- |
 | **[Onto](https://buildonto.dev)** | `v1.0-alpha` | Eliminating the "React Tax" for AI Agents. |
-| **[OpenStock](https://github.com/Open-Dev-Society/OpenStock)** | `Production` | 12,700+ Stars |
+| **[OpenStock](https://github.com/Open-Dev-Society/OpenStock)** | `Production` | 22,700+ Stars |
 | **[KineUI](https://kine-ui.vercel.app/)** | `Beta` | Spatial gesture interactions @ <16ms latency. |
 
 #### ✦ Impact
